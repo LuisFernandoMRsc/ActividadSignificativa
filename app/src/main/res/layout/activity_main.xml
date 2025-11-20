@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#F5F5F5"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- TÍTULO -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chuck Norris Jokes"
+        android:textSize="26sp"
+        android:textStyle="bold"
+        android:textColor="#4A148C"
+        android:gravity="center"
+        android:paddingBottom="20dp" />
+
+    <!-- JOKE CARD -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@android:color/white"
+        android:elevation="8dp"
+        android:padding="18dp"
+        android:layout_margin="10dp"
+        android:gravity="center"
+        android:clipToPadding="false">
+
+        <TextView
+            android:id="@+id/txtJoke"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aquí aparecerá el chiste"
+            android:padding="10dp"
+            android:textColor="#333333"
+            android:textSize="18sp"
+            android:gravity="center" />
+
+    </LinearLayout>
+
+    <!-- BOTONES -->
+    <Button
+        android:id="@+id/btnNuevo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Nuevo chiste"
+        android:background="#7E57C2"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="4dp"
+        android:radius="50dp" />
+
+    <Button
+        android:id="@+id/btnGuardar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Guardar en BD"
+        android:background="#5E35B1"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:layout_marginBottom="4dp"
+        android:radius="50dp" />
+
+    <Button
+        android:id="@+id/btnVer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ver guardados"
+        android:background="#311B92"
+        android:textColor="@android:color/white"
+        android:padding="12dp"
+        android:radius="50dp"
+        android:layout_marginTop="4dp" />
+
+</LinearLayout>

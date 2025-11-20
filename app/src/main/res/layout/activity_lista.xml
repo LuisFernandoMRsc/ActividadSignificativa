@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5F5F5"
+    android:padding="20dp">
+
+    <!-- TÍTULO -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Chistes Guardados"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#4A148C"
+        android:gravity="center"
+        android:paddingBottom="15dp"/>
+
+    <!-- TARJETA (Card simulada) -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:background="@android:color/white"
+        android:elevation="6dp"
+        android:padding="12dp"
+        android:orientation="vertical"
+        android:layout_margin="5dp"
+        android:clipToPadding="false"
+        android:gravity="center">
+
+        <ListView
+            android:id="@+id/listChistes"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:divider="#D1C4E9"
+            android:dividerHeight="1dp"
+            android:padding="4dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
